@@ -44,7 +44,6 @@ Since 2021, I've partnered with studios to ship experiences that scale and perfo
 - Roblox experience development and live systems
 - Discord automation platforms
 - Cinematic storytelling projects
-- Racing and aviation simulation systems
 
 ---
 
