@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1500&delay=500&center=true&vCenter=true&multiline=true&width=600&height=70&repeat=true&lines=systems+design+%7C+live+game+tooling;discord+automation+%7C+storytelling;production+partner;systems+design+%7C+live+game+tooling" alt="Typing animation" />
-</p>
-
-<p align="center">
   <a href="https://www.lua.org/" target="_blank"><img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" /></a>
   <a href="https://luau.org/" target="_blank"><img src="https://img.shields.io/badge/Luau-00A3E0?style=flat&logo=lua&logoColor=white" alt="Luau" style="height: 48px;" /></a>
   <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
