@@ -1,9 +1,9 @@
 <h1 align="center">
-  I'm <span style="color:#6366f1;">FlovereX</span>
+  FlovereX
 </h1>
 
 <p align="center">
-  <em>building immersive, community-driven experiences for Roblox</em>
+  Building immersive, community-driven experiences for Roblox
 </p>
 
 <p align="center">
@@ -29,46 +29,45 @@
 
 ---
 
-## what i do
+## About
 
-i've spent the last few years building systems that actually matter. real-time game logic, discord workflows that scale, narratives that stick. i work best solving actual problems, not just building features.
+I build systems that matter. Real-time game logic, production-scale Discord workflows, and cinematic narratives that engage. I specialize in solving complex problems with clean architecture and meticulous documentation.
 
-**what i bring:**
+**Core Expertise:**
 
-- systems design: roblox logic, game tooling, live infrastructure
-- discord automation: workflows that scale, handle the complex
-- storytelling: cinematic experiences that pull people in
-- production: planning, docs, iteration, shipping with confidence
+- Systems Design & Game Architecture
+- Live Infrastructure & Real-time Tooling
+- Discord Automation & Workflow Optimization
+- Narrative Design & Cinematic Experience
+- Production Planning & Documentation
 
-since 2021, i've partnered with studios to ship experiences that feel polished.
+Since 2021, I've partnered with studios to ship experiences that scale and perform.
+
+## Current Work
+
+- Roblox experience development and live systems
+- Discord automation platforms
+- Cinematic storytelling projects
+- Racing and aviation simulation systems
 
 ---
 
-## right now
-
-Roblox experience development
-Discord automation workflows
-Cinematic narratives
-Simulation systems (racing, aviation)
-
----
-
-## Connect
+## Get In Touch
 
 <p align="center">
-  <a href="https://floverex.dev">
-    <img src="https://img.shields.io/badge/website-floverex.dev-6366f1?style=flat-square&logoColor=white" />
+  <a href="https://floverex.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-floverex.dev-6366f1?style=flat-square&logoColor=white" />
   </a>
-  <a href="https://discord.com/users/FlovereX">
-    <img src="https://img.shields.io/badge/discord-@FlovereX-5865F2?style=flat-square&logo=discord&logoColor=white" />
+  <a href="https://discord.com/users/FlovereX" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-@FlovereX-5865F2?style=flat-square&logo=discord&logoColor=white" />
   </a>
-  <a href="mailto:hello@floverex.dev">
-    <img src="https://img.shields.io/badge/email-hello@floverex.dev-6366f1?style=flat-square&logo=gmail&logoColor=white" />
+  <a href="mailto:hello@floverex.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Email-hello@floverex.dev-6366f1?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://floverex.dev/projects">View Featured Work</a> • 
+  <a href="https://floverex.dev/projects">Featured Work</a> • 
   <a href="https://floverex.dev/contact">Start a Project</a> • 
-  <a href="https://floverex.dev/resume">Résumé</a>
+  <a href="https://floverex.dev/resume">Resume</a>
 </p>
