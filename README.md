@@ -20,7 +20,7 @@
   <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /></a>
   <a href="https://www.mongodb.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></a>
   <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
-  <a href="https://cursor.com/" target="_blank"><img src="https://cursor.com/favicon.ico" alt="Cursor" style="height: 32px; border-radius: 6px;" /></a>
+  <a href="https://cursor.com/" target="_blank"><img src="https://cursor.com/favicon.ico" alt="Cursor" style="height: 48px; padding: 6px; background: #0f172a; border-radius: 8px;" /></a>
 </p>
 
 ---
