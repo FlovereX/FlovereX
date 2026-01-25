@@ -1,5 +1,5 @@
 <h1 align="center">
-  i'm <span style="color:#6366f1;">FlovereX</span> 🎮
+  I'm <span style="color:#6366f1;">FlovereX</span> 🎮
 </h1>
 
 <p align="center">
@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&center=true&vCenter=true&multiline=true&width=550&height=80&lines=Systems+Design+%7C+Live+Game+Tooling;Discord+Automation+%7C+Storytelling;Collaborative+Production+Partner" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&center=true&vCenter=true&multiline=true&width=550&height=80&repeat=true&lines=Systems+Design+%7C+Live+Game+Tooling;Discord+Automation+%7C+Storytelling;Collaborative+Production+Partner" alt="Typing animation" />
 </p>
 
 <p align="center">
   <a href="https://www.lua.org/" target="_blank"><img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" /></a>
-  <a href="https://luau.org/" target="_blank"><img src="https://skillicons.dev/icons?i=luau&theme=dark" alt="Luau" /></a>
+  <a href="https://luau.org/" target="_blank"><img src="https://img.shields.io/badge/Luau-00A3E0?style=flat&logo=lua&logoColor=white" alt="Luau" style="height: 48px;" /></a>
   <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
   <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
@@ -29,16 +29,18 @@
 
 ---
 
-## About Me
+## what i do
 
-I combine hands-on systems design with production discipline. My work spans:
+i've spent the last few years building systems that actually matter — whether that's real-time game logic, discord workflows that scale, or narratives that stick. i work best when i'm solving actual problems, not just building features.
 
-- **Roblox Systems**: Group rank logic, live game tooling, real-time systems
-- **Discord Workflows**: Automation, community tooling, integration
-- **Storytelling**: Cinematic narratives, immersive experiences
-- **Infrastructure**: Planning, documentation, continuous iteration
+my foundation:
 
-Since **2021**, I've partnered with studios to launch experiences with confidence.
+- **systems design** — roblox logic, game tooling, live infrastructure
+- **discord automation** — workflows that handle the boring stuff so teams can focus
+- **storytelling** — cinematic experiences that pull people in
+- **production** — planning, docs, iteration; launching stuff that works
+
+since 2021, i've partnered with studios to ship experiences that feel polished.
 
 ---
 
