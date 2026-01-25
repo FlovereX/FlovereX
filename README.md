@@ -7,20 +7,20 @@
 </p>
 
 <p align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
+  <a href="https://discord.js.org/" target="_blank"><img src="https://skillicons.dev/icons?i=discordjs&theme=dark" alt="Discord.js" /></a>
+  <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
+  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a>
   <a href="https://www.lua.org/" target="_blank"><img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" /></a>
   <a href="https://luau.org/" target="_blank"><img src="https://img.shields.io/badge/Luau-00A3E0?style=flat&logo=lua&logoColor=white" alt="Luau" style="height: 48px;" /></a>
-  <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a>
-  <a href="https://discord.js.org/" target="_blank"><img src="https://skillicons.dev/icons?i=discordjs&theme=dark" alt="Discord.js" /></a>
   <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
   <a href="https://www.npmjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=npm&theme=dark" alt="npm" /></a>
   <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /></a>
   <a href="https://www.mongodb.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></a>
   <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
-  <a href="https://cursor.com/" target="_blank"><img src="https://skillicons.dev/icons?i=cursor&theme=dark" alt="Cursor" /></a>
+  <a href="https://cursor.com/" target="_blank"><img src="https://www.cursor.com/favicon-32x32.png" alt="Cursor" style="height: 40px; border-radius: 6px;" /></a>
 </p>
 
 ---
