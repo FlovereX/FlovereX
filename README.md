@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Building immersive, community-driven experiences for Roblox
+  Building immersive, community-driven experiences
 </p>
 
 <p align="center">
