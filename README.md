@@ -1,5 +1,5 @@
 <h1 align="center">
-  I'm <span style="color:#6366f1;">FlovereX</span> 🎮
+  I'm <span style="color:#6366f1;">FlovereX</span>
 </h1>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&center=true&vCenter=true&multiline=true&width=550&height=80&repeat=true&lines=Systems+Design+%7C+Live+Game+Tooling;Discord+Automation+%7C+Storytelling;Collaborative+Production+Partner" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1500&delay=500&center=true&vCenter=true&multiline=true&width=600&height=70&repeat=true&lines=systems+design+%7C+live+game+tooling;discord+automation+%7C+storytelling;production+partner;systems+design+%7C+live+game+tooling" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -31,25 +31,25 @@
 
 ## what i do
 
-i've spent the last few years building systems that actually matter — whether that's real-time game logic, discord workflows that scale, or narratives that stick. i work best when i'm solving actual problems, not just building features.
+i've spent the last few years building systems that actually matter. real-time game logic, discord workflows that scale, narratives that stick. i work best solving actual problems, not just building features.
 
-my foundation:
+**what i bring:**
 
-- **systems design** — roblox logic, game tooling, live infrastructure
-- **discord automation** — workflows that handle the boring stuff so teams can focus
-- **storytelling** — cinematic experiences that pull people in
-- **production** — planning, docs, iteration; launching stuff that works
+- systems design: roblox logic, game tooling, live infrastructure
+- discord automation: workflows that scale, handle the complex
+- storytelling: cinematic experiences that pull people in
+- production: planning, docs, iteration, shipping with confidence
 
 since 2021, i've partnered with studios to ship experiences that feel polished.
 
 ---
 
-## Recent Focus
+## right now
 
-🎯 Roblox experience development  
-🤖 Discord automation & workflows  
-📽️ Cinematic storytelling & narrative design  
-🏎️ Racing & aviation simulation systems
+Roblox experience development
+Discord automation workflows
+Cinematic narratives
+Simulation systems (racing, aviation)
 
 ---
 
