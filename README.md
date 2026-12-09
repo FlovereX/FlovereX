@@ -57,7 +57,6 @@ can improve creative and media production workflows.
 ## Current Interests
 
 - Software for film and live production
-- AI-assisted applications
 - Automation and workflow optimization
 - Interactive media and emerging technologies
 
