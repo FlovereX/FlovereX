@@ -1,68 +1,74 @@
-<h1 align="center">
-  FlovereX
-</h1>
+
+<h1 align="center">FlovereX</h1>
 
 <p align="center">
-  Building immersive, community-driven experiences
+  Developer · Filmmaker · Creative Technologist
 </p>
 
 <p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
-  <a href="https://discord.js.org/" target="_blank"><img src="https://skillicons.dev/icons?i=discordjs&theme=dark" alt="Discord.js" /></a>
-  <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a>
-  <a href="https://www.lua.org/" target="_blank"><img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" /></a>
-  <a href="https://luau.org/" target="_blank"><img src="https://img.shields.io/badge/Luau-00A3E0?style=flat&logo=lua&logoColor=white" alt="Luau" style="height: 48px;" /></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
-  <a href="https://www.npmjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=npm&theme=dark" alt="npm" /></a>
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></a>
-  <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
-  <a href="https://cursor.com/" target="_blank"><img src="https://cursor.com/favicon.ico" alt="Cursor" style="height: 48px; padding: 6px; background: #0f172a; border-radius: 8px;" /></a>
+  <a href="https://floverex.dev">
+    <img src="https://img.shields.io/badge/Portfolio-floverex.dev-18181b?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:hello@floverex.dev">
+    <img src="https://img.shields.io/badge/Email-Contact-18181b?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
 
-## About
+## About Me
 
-I build systems that matter. Real-time game logic, production-scale Discord workflows, and cinematic narratives that engage. I specialize in solving complex problems with clean architecture and meticulous documentation.
+I'm Kieth Tyler Flores, a developer and creative technologist based
+in Tennessee with a background in software development, digital
+infrastructure, filmmaking, and live production.
 
-**Core Expertise:**
+Since 2021, I've worked on interactive experiences, real-time systems,
+automation, and digital platforms. Today, I'm exploring how technology
+can improve creative and media production workflows.
 
-- Systems Design & Game Architecture
-- Live Infrastructure & Real-time Tooling
-- Discord Automation & Workflow Optimization
-- Narrative Design & Cinematic Experience
-- Production Planning & Documentation
+## What I Do
 
-Since 2021, I've partnered with studios to ship experiences that scale and perform.
+- Full-stack web development
+- Real-time systems and game architecture
+- Discord automation and integrations
+- Server infrastructure and deployment
+- Media production tools and workflows
+- Interactive and experimental technologies
 
-## Current Work
+## Tech Stack
 
-- Roblox experience development and live systems
-- Discord automation platforms
-- Cinematic storytelling projects
+**Languages & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,html,css,lua,discordjs&theme=dark" alt="Languages and frameworks" />
+</p>
+
+**Infrastructure & Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,git,github,npm,vscode&theme=dark" alt="Development tools" />
+</p>
+
+## Ventures
+
+- **FlovereX Studios:** Film, broadcast, and creative production.
+- **Nodify Host:** Hosting and digital infrastructure.
+
+## Current Interests
+
+- Software for film and live production
+- AI-assisted applications
+- Automation and workflow optimization
+- Interactive media and emerging technologies
 
 ---
 
-## Get In Touch
-
 <p align="center">
-  <a href="https://floverex.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-floverex.dev-6366f1?style=flat-square&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/FlovereX" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-@FlovereX-5865F2?style=flat-square&logo=discord&logoColor=white" />
-  </a>
-  <a href="mailto:hello@floverex.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Email-hello@floverex.dev-6366f1?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://floverex.dev/projects">Featured Work</a> • 
-  <a href="https://floverex.dev/contact">Start a Project</a> • 
+  <a href="https://floverex.dev">Website</a> •
+  <a href="https://floverex.dev/projects">Projects</a> •
   <a href="https://floverex.dev/resume">Resume</a>
+</p>
+
+<p align="center">
+  <sub>Building at the intersection of creativity and technology.</sub>
 </p>
